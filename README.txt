@@ -6,8 +6,7 @@ WHAT IT IS
   This is a cleaned demo copy of an app made for a real shop, shared with the shop's agreement.
   It has no real customers, keys, payment details or contact details.
 
-  THIS COPY CONTAINS DELIBERATE BUGS. It is used to test code-understanding tools.
-  Do not use it to run a real shop.
+  For demonstration only. Do not use it to run a real shop.
 
 WHAT IS WHERE
   app/                  the website. Customer page at /, shop page at /admin/
