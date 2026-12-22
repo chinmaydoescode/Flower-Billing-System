@@ -1,0 +1,7 @@
+.env
+.env.*
+.DS_Store
+*.zip
+backup.json
+shop-backup-*
+.wrangler/

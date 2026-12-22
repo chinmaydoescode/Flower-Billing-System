@@ -1,0 +1,2 @@
+-- Loyalty now counts only after the customer's QR is scanned (or they sign up at the counter).
+-- Paste setup.sql instead: it is safe to run again and already contains this. This file is kept for the record.

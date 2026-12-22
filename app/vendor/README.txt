@@ -1,0 +1,16 @@
+Pinned copies, downloaded 17 Dec 2026. Libraries from cdn.jsdelivr.net/npm, fonts from Google Fonts.
+qrcode-generator 1.4.4, html5-qrcode 2.3.8, @supabase/supabase-js 2.45.4 (umd)
+660b12437b1d747e3e68b8be0685c08cb728140110ad213f167b14b66f8b1d8e  html5-qrcode.min.js
+18ae399f81182bc9de916e9c77b195df20cc58d6f2d55a62b085a299f1bf1780  qrcode.js
+8596965fe918e656600a1b568d3a168f5c0d3d22a600886bb6f44a6555db01e7  supabase.js
+99732625d201368a3d6d9f0eebef8717a083c7c16be5b5df13883f4f149a1ab0  noto-devanagari-400.woff2
+debdb68e8762f7470ef1d9bc4d7efd46f2464f1682f45e041f1db113d043e82d  noto-devanagari-600.woff2
+23617a1bf667dd6a29e2724ac6595e75924549d1c25e8672e2346ef38bc9984a  poppins-devanagari-400.woff2
+9c8c47ee0aeaa2d378f4e5d5719ecbf05a601a35c285d0d48b888106bb15cf49  poppins-devanagari-500.woff2
+6d8ef422be4d827037f6f2d5766a0808018876fa5e9aa9a92787fad9d1f17938  poppins-devanagari-600.woff2
+3dc5d0c52428fe1696264907a1054ebbaac07f8cbe45832c105f819c2ae397c0  poppins-latin-400.woff2
+289e0afc8be731a86822349e54557296f145926496bd2138db1bac0db77f77a2  poppins-latin-500.woff2
+872e862918591a9e824dc03ed92f05729435ffbb8ebbb10eff7eda26592b1798  poppins-latin-600.woff2
+1fae5e73d2788ee1dea1d76eca3a9f157a0386de6be8c280d076a53a64c358a1  poppins-latin-ext-400.woff2
+f8f0c28661c88edbcee022a4a80657619e8931af8c2a47c28e230307e2af30e5  poppins-latin-ext-500.woff2
+72efc6a32cfd37c557108628cffa01153c480c3d4cde556744406e50b9d8e9f7  poppins-latin-ext-600.woff2

@@ -1,0 +1,2 @@
+-- Loyalty: only a QR scan counts, one scan per bill. Money is counted on the day it was paid (advance_log). Customer history.
+-- Paste setup.sql instead: it is safe to run again and already contains this. This file is kept for the record.

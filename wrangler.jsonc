@@ -1,0 +1,6 @@
+{
+  // Cloudflare hosting: serves the files in app/ (including app/_headers). No server code.
+  "name": "flower-billing-system",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./app" }
+}
